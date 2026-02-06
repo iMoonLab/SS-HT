@@ -1,0 +1,16 @@
+# Project specific ignores
+logs/          # config.yaml: log_dir
+results/       # config.yaml: result_dir
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
