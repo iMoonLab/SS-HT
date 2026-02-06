@@ -103,13 +103,7 @@ If you find this work useful, please consider citing our paper:
 
 ---
 
-## � License
-
-This project is licensed under the Apache License 2.0 - see the [LICENSE](LICENSE) file for details.
-
----
-
-## �📬 Contact
+## 📬 Contact
 
 SS-HT is maintained by [iMoon-Lab](http://moon-lab.tech/), Tsinghua University.
 For questions, please contact [Yifan Feng](mailto:evanfeng97@gmail.com).
